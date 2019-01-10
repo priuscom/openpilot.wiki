@@ -11,7 +11,7 @@ Purpose for this fork is only to have clean code only which has been verified wo
 > * GAS-accelerates bit higher than stock on resume.
 > * LKA- Disables the OP steering so you can  have stock ACC.
 > * TR- If you have DSU unplugged, It will allow you to change the following distance from stock button.
-> * SLO-off sets the set speed for ACC.
+> * SLO-off sets the set speed for ACC to lower value except for higher.
 ***
 
 
