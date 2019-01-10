@@ -5,7 +5,7 @@ Purpose for this fork is only to have clean code only which has been verified wo
 ### Why would you want to use the community branches over default from OP?
 Well default OP branch is not tuned much when it comes to each car.It doesn't mean it's bad it's just that tuning things here or gimmicks in general doesn't always get upstreamed by official OP that's why a lot of community have their forks for their cars except for official.
 
-**Following i will describe each branch and what it does in general.**
+**Following i will describe each branch and what it does in general:**
 
 1. Devel and Release2 are default of official comma's OP.
 
