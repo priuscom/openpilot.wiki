@@ -1,10 +1,18 @@
 # Welcome to the openpilot prius fork wiki!
 
-Purpose for this fork is only to have clean code only which has been verified working with all the tests on my personal branch and other community branches. Following i will describe each branch and what it does in general.
+Purpose for this fork is only to have clean code only which has been verified working with all the tests on my personal branch and other community branches. 
+
+### Why would you want to use the community branches over default from OP?
+Well default OP branch is not tuned much when it comes to each car.It doesn't mean it's bad it's just that tuning things here or gimmicks in general doesn't always get upstreamed by official OP that's why a lot of community have their forks for their cars except for official.
+
+**Following i will describe each branch and what it does in general.**
 
 1. Devel and Release2 are default of official comma's OP.
+
 2. alca- has all of the goodies for auto lane change,tr-state with switching vision from wiggle to non wiggle,yes it does have Toyota pedal support along with it has some tuning branch the original FeedForward from @Gernby.
+
 3. gimmicks_nopedal is with some prius changes where default it's using release2 except for devel built by Arne Schwarck although pedal code is there but for some reason it doesn't work on prius since Arne has too much stuff on his branch i didn't even bother troubleshooting yet.The branch name says it all it does have a lot of gimmicks. Following i will share some UI buttons info which is some available on alca branch as well.
+
 ***
 > * snd- has tesla's autopilot typo of sounds where default stocks are disabled by me not officially through there branches since i hate the stock beeps either way.
 > * ALC-auto lane change with 3 modes.
@@ -16,6 +24,7 @@ Purpose for this fork is only to have clean code only which has been verified wo
 
 
 4. resonant- is all of the tuning done by @Gernby with Toyota Pedal support.
+
 5. vsr- It's work done by Nate Flagg for small lag on steering another words decreasing ping pongs on prius. After doing a lot of tests i have found resonant and vsr to be similar results.
 
 # How to install each branch with AIO(All in one script)?
