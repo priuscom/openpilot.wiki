@@ -10,7 +10,7 @@ Purpose for this fork is only to have clean code only which has been verified wo
 
 # How to install each branch with AIO(All in one script)?
 
-Following i will share the AIO script for each branch where you can make switch from your phone using ssh app + tethering instructions for ssh through phone can be [found here.](https://openmechanics.github.io/ssh)
+Following i will share the AIO script for each branch where you can make the switch from your phone for more info regarding it which can be [found here.](https://openmechanics.github.io/ssh)
 
 ###  resonant
 
