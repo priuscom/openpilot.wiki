@@ -27,6 +27,8 @@ Well default OP branch is not tuned much when it comes to each car.It doesn't me
 
 5. vsr- It's work done by Nate Flagg for small lag on steering another words decreasing ping pongs on prius. After doing a lot of tests i have found resonant and vsr to be similar results.
 
+4. flag- the most tuned branch to smooth prius overall which will have my final touches for the testing i have done for months now:)
+
 # How to install each branch with AIO(All in one script)?
 
 Following i will share the AIO script for each branch where you can make the switch from your phone for more info regarding it which can be [found here.](https://openmechanics.github.io/ssh)
