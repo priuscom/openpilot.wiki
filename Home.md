@@ -24,6 +24,7 @@ Well default OP branch is not tuned much when it comes to each car.It doesn't me
 
 
 4. resonant- is all of the tuning done by @Gernby with Toyota Pedal support.
+4.1  resonant058- is version bump untested.
 
 5. vsr- It's work done by Nate Flagg for small lag on steering another words decreasing ping pongs on prius. After doing a lot of tests i have found resonant and vsr to be similar results.
 
@@ -44,6 +45,10 @@ Following i will share the AIO script for each branch where you can make the swi
 ### resonant
 
 > `cd /data && rm -rf openpilot* && git clone https://github.com/priuscom/openpilot && cd openpilot && git checkout resonant && reboot`
+
+### resonant058
+
+> `cd /data && rm -rf openpilot* && git clone https://github.com/priuscom/openpilot && cd openpilot && git checkout resonant058 && reboot`
 
 ### vsr
 
