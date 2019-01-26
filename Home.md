@@ -24,7 +24,7 @@ Well default OP branch is not tuned much when it comes to each car.It doesn't me
 
 
 4. resonant- is all of the tuning done by @Gernby with Toyota Pedal support.
-4.1  resonant058- is version bump untested.
+* resonant058- is version bump untested to 0.5.8 untested
 
 5. vsr- It's work done by Nate Flagg for small lag on steering another words decreasing ping pongs on prius. After doing a lot of tests i have found resonant and vsr to be similar results.
 
