@@ -28,7 +28,7 @@ Well default OP branch is not tuned much when it comes to each car.It doesn't me
 
 5. vsr(running 0.5.8 devel)- It's work done by Nate Flagg for small lag on steering another words decreasing ping pongs on prius. After doing a lot of tests i have found resonant and vsr to be similar results.
 
-4. FLag(running 0.5.8 devel)- the most tuned branch to smooth prius overall which will have my final touches for the testing i have done for months now yes it does have pedal support. There might be a bug with 0.5.8 it's beta.I haven't pushed all of the changes yet.
+4. FLag(running 0.5.8 devel)- the most tuned branch to smooth prius overall which will have my final touches for the testing i have done for months now yes it does have pedal support. I will be making changes here there to this branch but at the moment it's close to perfect. The branch makes way more sense now since latest version of op has slow down at curves using maps so you will experience the best overall results. The lag will be still there since the new theory called deadband needs some work but at the moment it is about 70% smoothish like anything else nothing is perfect. 
 
 # How to install each branch with AIO(All in one script)?
 
