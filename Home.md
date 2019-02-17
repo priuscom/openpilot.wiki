@@ -30,6 +30,12 @@ Well default OP branch is not tuned much when it comes to each car.It doesn't me
 
 4. FLag(running 0.5.8 devel)- the most tuned branch to smooth prius overall which will have my final touches for the testing i have done for months now yes it does have pedal support. I will be making changes here there to this branch but at the moment it's close to perfect. The branch makes way more sense now since latest version of op has slow down at curves using maps so you will experience the best overall results. The lag will be still there since the new theory called deadband needs some work but at the moment it is about 70% smoothish like anything else nothing is perfect.  Pease note this branch is in testing stage some changes will occur here and there.
 
+5. FLag_Devel(running 0.5.8 devel)- Due to some more testings reasons i have now created devel version so this way default FLag doesn't F*Up. Following is list of new things it includes.
+     * Decreasing lane width for lat & path controls due to OSM slow down reason PBJ.
+     * Starts to steer way before curve begins.
+     * EON charging limit 60-70%(To improve EON's battery health)
+     * Screenoff(To improve thermal)
+
 # How to install each branch with AIO(All in one script)?
 
 Following i will share the AIO script for each branch where you can make the switch from your phone for more info regarding it which can be [found here.](https://openmechanics.github.io/ssh)
@@ -57,6 +63,10 @@ Following i will share the AIO script for each branch where you can make the swi
 ### FLag
 
 > `cd /data && rm -rf openpilot* && git clone https://github.com/priuscom/openpilot && cd openpilot && git checkout FLag && reboot`
+
+### FLag Devel
+
+> `cd /data && rm -rf openpilot* && git clone https://github.com/priuscom/openpilot && cd openpilot && git checkout FLag_Devel && reboot`
 
 
 
