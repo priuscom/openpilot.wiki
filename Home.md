@@ -43,6 +43,8 @@ Following i will share the AIO script for each branch where you can make the swi
 ###  alca
 
 >` cd /data && rm -rf openpilot* && git clone https://github.com/priuscom/openpilot && cd openpilot && git checkout alca && reboot`
+***
+
 
 ### gimmicks_nopedal
 
