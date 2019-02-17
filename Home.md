@@ -9,7 +9,7 @@ Well default OP branch is not tuned much when it comes to each car.It doesn't me
 
 1. Devel and Release2 are default of official comma's OP.
 
-2. alca-(running 0.5.7 devel) has all of the goodies for auto lane change,tr-state with switching vision from wiggle to non wiggle,yes it does have Toyota pedal support along with it has some tuning branch the original FeedForward from @Gernby.
+2.  ~Removed Temporarily due to visiond bug alca-(running 0.5.7 devel) has all of the goodies for auto lane change,tr-state with switching vision from wiggle to non wiggle,yes it does have Toyota pedal support along with it has some tuning branch the original FeedForward from @Gernby.~
 
 3. gimmicks_nopedal(running 0.5.7 release2) is with some prius changes where default it's using release2 except for devel built by Arne Schwarck although pedal code is there but for some reason it doesn't work on prius since Arne has too much stuff on his branch i didn't even bother troubleshooting yet.The branch name says it all it does have a lot of gimmicks. Following i will share some UI buttons info which is some available on alca branch as well.
 
