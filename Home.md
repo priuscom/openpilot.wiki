@@ -7,7 +7,7 @@ Well default OP branch is not tuned much when it comes to each car.It doesn't me
 
 **Following i will describe each branch and what it does in general:**
 
-*Best branch for prius as of March 2019 is FLag_and_Chill*
+### **Best branch for prius as of March 2019 is FLag_and_Chill**
 
 1. Devel and Release2 are default of official comma's OP.
 
