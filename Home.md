@@ -7,6 +7,8 @@ Well default OP branch is not tuned much when it comes to each car.It doesn't me
 
 **Following i will describe each branch and what it does in general:**
 
+*Best branch for prius as of March 2019 is FLag_and_Chill*
+
 1. Devel and Release2 are default of official comma's OP.
 
 2.  ~Removed Temporarily due to visiond bug alca-(running 0.5.7 devel) has all of the goodies for auto lane change,tr-state with switching vision from wiggle to non wiggle,yes it does have Toyota pedal support along with it has some tuning branch the original FeedForward from @Gernby.~
@@ -30,7 +32,7 @@ Well default OP branch is not tuned much when it comes to each car.It doesn't me
 
 4. FLag(running 0.5.8 devel)- the most tuned branch to smooth prius overall which will have my final touches for the testing i have done for months now yes it does have pedal support. I will be making changes here there to this branch but at the moment it's close to perfect. The branch makes way more sense now since latest version of op has slow down at curves using maps so you will experience the best overall results. The lag will be still there since the new theory called deadband needs some work but at the moment it is about 70% smoothish like anything else nothing is perfect.  Pease note this branch is in testing stage some changes will occur here and there.
 
-5. FLag_and_Chill(running 0.5.6 devel)- Updated March 2018 most stable branch for Prius better than OG FLag:)
+5. FLag_and_Chill(running 0.5.6 devel)- Updated March 2019 most stable branch for Prius better than OG FLag:)
 * Pedal code added
 * SNG(Stop and go hack added)
 
