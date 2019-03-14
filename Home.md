@@ -26,7 +26,6 @@ Well default OP branch is not tuned much when it comes to each car.It doesn't me
 
 
 4. resonant(running 0.5.7 devel)- is all of the tuning done by @Gernby with Toyota Pedal support.
-* resonant058(running 0.5.8)- untested should work.
 
 5. vsr(running 0.5.8 devel)- It's work done by Nate Flagg for small lag on steering another words decreasing ping pongs on prius. After doing a lot of tests i have found resonant and vsr to be similar results.
 
@@ -45,6 +44,8 @@ Following i will share the AIO script for each branch where you can make the swi
 
 >` cd /data && rm -rf openpilot* && git clone https://github.com/priuscom/openpilot && cd openpilot && git checkout alca && reboot`
 ***
+***
+
 
 
 ### gimmicks_nopedal
